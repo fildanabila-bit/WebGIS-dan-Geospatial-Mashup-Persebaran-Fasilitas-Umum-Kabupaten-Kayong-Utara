@@ -1,0 +1,118 @@
+/* =====================================
+   BODY
+===================================== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header {
+    background: #1d4e89;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.header p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* =====================================
+   MAP
+===================================== */
+
+#map {
+    width: 100%;
+    height: calc(100vh - 110px);
+}
+
+/* =====================================
+   LEGENDA
+===================================== */
+
+.legend {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    line-height: 24px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    font-size: 14px;
+}
+
+.legend h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.legend i {
+    width: 16px;
+    height: 16px;
+    float: left;
+    margin-right: 8px;
+    opacity: 0.9;
+}
+
+/* =====================================
+   POPUP
+===================================== */
+
+.leaflet-popup-content-wrapper {
+    border-radius: 12px;
+}
+
+.leaflet-popup-content {
+    margin: 12px;
+    font-size: 14px;
+}
+
+/* =====================================
+   CONTROL LAYER
+===================================== */
+
+.leaflet-control-layers {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.creator-box{
+
+    position: absolute;
+
+    bottom: 20px;
+    left: 20px;
+
+    background: white;
+
+    padding: 12px 15px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+
+    z-index: 1000;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+.creator-box h4{
+    margin: 0 0 5px 0;
+
+    color: #1e3a8a;
+}
